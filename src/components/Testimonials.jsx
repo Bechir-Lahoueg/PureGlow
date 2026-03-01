@@ -4,21 +4,21 @@ import { useRef } from 'react';
 
 const testimonials = [
   {
-    name: "Sophie M.",
+    name: "Rawen M.",
     role: "Peau sensible",
     content: "J'ai enfin trouvé le produit qui convient à ma peau réactive. Les rougeurs ont diminué en seulement 2 semaines !",
     rating: 5,
     image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=faces"
   },
   {
-    name: "Marie L.",
+    name: "Sarra L.",
     role: "Peau mixte",
     content: "L'analyse était précise et le produit recommandé a vraiment transformé ma peau. Je ne peux plus m'en passer.",
     rating: 5,
     image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=faces"
   },
   {
-    name: "Claire D.",
+    name: "Rana D.",
     role: "Peau mature",
     content: "Impressionnant ! Les ridules sont moins visibles et ma peau est plus ferme. Un vrai changement visible.",
     rating: 5,

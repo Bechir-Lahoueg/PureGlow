@@ -47,8 +47,8 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4">Contact</h4>
             <ul className="space-y-2 text-gray-400">
-              <li>contact@skinpredict.com</li>
-              <li>+33 1 23 45 67 89</li>
+              <li>contact@pureglow.com</li>
+              <li>+216 28509217</li>
               <li className="pt-4 flex gap-4">
                 <a href="#" className="hover:text-sage-300 transition-colors">
                   <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -66,7 +66,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
-          <p>© 2024 PureGlow. Tous droits réservés. Application de démonstration.</p>
+          <p>© 2026 PureGlow. Tous droits réservés. Application de démonstration.</p>
           <p className="mt-2 text-xs">
             Cette application est un projet de démonstration. Les produits et témoignages sont fictifs.
           </p>

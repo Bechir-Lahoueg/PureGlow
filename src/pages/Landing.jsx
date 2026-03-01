@@ -1,5 +1,6 @@
 import Hero from '../components/Hero';
 import HowItWorks from '../components/HowItWorks';
+import ProductCarousel from '../components/ProductCarousel';
 import Features from '../components/Features';
 import Testimonials from '../components/Testimonials';
 import Footer from '../components/Footer';
@@ -13,6 +14,7 @@ const Landing = ({ onAnalyzeClick }) => {
       <Hero onAnalyzeClick={onAnalyzeClick} />
       <HowItWorks />
       <Features />
+      <ProductCarousel />
       <Testimonials />
       <Footer />
     </div>
